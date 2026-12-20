@@ -57,3 +57,8 @@
 <div align="center">
     <img src="https://komarev.com/ghpvc/?username=MatrixTM26&label=PROFILE%20VIEWS&color=000000&style=flat" alt="Profile View" />
 </div>
+
+
+
+[![GitHub stats](https://gitshine.com/card/MatrixTM26)](https://gitshine.com/stats/MatrixTM26)
+[![GitHub badges](https://gitshine.com/badges/MatrixTM26)](https://gitshine.com/stats/MatrixTM26#badges)

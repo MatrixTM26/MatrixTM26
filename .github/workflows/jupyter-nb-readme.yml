@@ -3,7 +3,7 @@ name: Convert Notebook to README
 on:
   push:
     branches:
-      - master
+      - main
     paths:
       - notebooks/README.ipynb
       - .github/workflows/convert-readme.yml

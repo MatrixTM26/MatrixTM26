@@ -1,17 +1,44 @@
-  - uses: actions/setup-python@v5
-    with:
-      python-version: "3.12"
+name: Convert Notebook to README
 
-  - run: pip install nbconvert jupyter
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - notebooks/README.ipynb
+      - .github/workflows/convert-readme.yml
+  workflow_dispatch:
 
-  - run: jupyter nbconvert --to markdown README.ipynb
+permissions:
+  contents: write
 
-  - name: Commit generated README
-    run: |
-      git config --local user.name "github-actions"
-      git config --local user.email "github-actions@github.com"
-      git add README.md
-      if ! git diff --cached --quiet; then
-        git commit -m "Auto-update README.md from notebook"
-        git push
-      fi
+concurrency:
+  group: convert-readme
+  cancel-in-progress: true
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install nbconvert
+        run: pip install nbconvert
+
+      - name: Convert notebook
+        run: jupyter nbconvert --to markdown notebooks/README.ipynb --output-dir . --output README
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "docs: update README from notebook"
+          git push
+

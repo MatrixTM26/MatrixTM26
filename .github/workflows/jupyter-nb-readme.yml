@@ -1,0 +1,17 @@
+  - uses: actions/setup-python@v5
+    with:
+      python-version: "3.12"
+
+  - run: pip install nbconvert jupyter
+
+  - run: jupyter nbconvert --to markdown README.ipynb
+
+  - name: Commit generated README
+    run: |
+      git config --local user.name "github-actions"
+      git config --local user.email "github-actions@github.com"
+      git add README.md
+      if ! git diff --cached --quiet; then
+        git commit -m "Auto-update README.md from notebook"
+        git push
+      fi

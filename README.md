@@ -6,6 +6,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Tourney&weight=600&size=50&duration=3000&pause=500&color=6200e8&center=true&vCenter=true&width=750&height=100&lines=HI+THERE!;WELCOME+TO+MY+GITHUB;IM+MATRIXTM26" width="100%">
 </div>
 
+<!---
 <div align="center" style="border-radius: 10px; border-left: 4px solid #0f0f0f; border-bottom: 4px solid #0f0f0f; border-right: 4px solid #ffffff; border-top: 4px solid #ffffff; transform: rotate(0deg); padding: 1rem;">
     <p align="left" style="font-family: monospace; color: #ffffff; text-shadow: 2px 2px 2px #2b006f;">
         <i>
@@ -20,6 +21,8 @@
 </div>
 
 <hr>
+--->
+
 
 <div align="center" style="border-radius: 10px; border-left: 4px solid #0f0f0f; border-bottom: 4px solid #0f0f0f; border-right: 4px solid #ffffff; border-top: 4px solid #ffffff; transform: rotate(0deg); padding: 1rem;">
     <img style="border-radius: 15px; border: 2px solid #6200e8; transform: rotate(0deg);" width="100%" src="https://raw.githubusercontent.com/MatrixTM26/MatrixTM26/refs/heads/master/profile-3d-contrib/profile-night-rainbow.svg" alt="header gif" />

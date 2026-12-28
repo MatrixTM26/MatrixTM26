@@ -1,8 +1,8 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=matrixtm26"-->
-<picture>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=matrixtm26">
+    <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-map?username=matrixtm26&mode=dark&v=2026-11-11" />
     <img src="https://www.gitskins.com/api/section/metro-map?username=matrixtm26&mode=dark&v=2026-11-11" width="100%" alt="TM's repositories as a metro map, one line per language" />
-</picture>
+    </picture>
 </a>
 
 <picture>

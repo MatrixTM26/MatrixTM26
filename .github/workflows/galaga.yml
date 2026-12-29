@@ -23,7 +23,7 @@ jobs:
           games: "galaga"
 
       - name: Push SVG ke branch output (pacman-output)
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: pacman-output
           build_dir: dist

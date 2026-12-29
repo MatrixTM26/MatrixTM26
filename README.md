@@ -28,3 +28,7 @@
 
 
 <p><a href="https://gitshine.com/stats/MatrixTM26"><img src="https://gitshine.com/card/MatrixTM26?layout=compact" width="49%" alt="MatrixTM26's GitHub compact card"></a> <a href="https://gitshine.com/stats/MatrixTM26"><img src="https://gitshine.com/card/MatrixTM26?layout=languages" width="49%" alt="MatrixTM26's GitHub languages card"></a></p>
+
+## Contact
+
+[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)

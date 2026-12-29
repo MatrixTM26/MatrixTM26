@@ -22,3 +22,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-log?username=matrixtm26&mode=dark&v=2026-11-11" />
     <img src="https://www.gitskins.com/api/section/metro-log?username=matrixtm26&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
+
+## Contact
+
+[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)

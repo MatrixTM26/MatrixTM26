@@ -26,7 +26,7 @@
 
 <div align="center">
     <h3 align="center">Contact ✉️</h3>
-    <button><a href="anonymous.matrixtm26.dev@gmail.com">send mail</a></button>
+    <button><a href="mailto:anonymous.matrixtm26.dev@gmail.com">send mail</a></button>
     &middot;
     <button><a href="https://xtm26.vercel.app">portfolio</a></button>
 </div>

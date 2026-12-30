@@ -22,6 +22,21 @@
     <img src="https://www.gitskins.com/api/section/metro-log?username=matrixtm26&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-## Contact
+<hr>
 
-[CONTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
+<div align="center">
+    <h3 align="center">Contact ✉️</h3>
+    <button><a href="anonymous.matrixtm26.dev@gmail.com">send mail</a></button>
+    &middot;
+    <button><a href="https://xtm26.vercel.app">portfolio</a></button>
+</div>
+
+<div align="center">
+    <h3 align="center">Buy me a coffe ☕</h3>
+    <button><a href="https://paypal.me/TeukuMaulana">paypal</a></button>
+    &middot;
+    <button><a href="https://ko-fi.com/MatrixTM26">ko-fi</a></button>
+    &middot;
+    <button><a href="https://trakteer.id/MatrixTM26">trakteer</a></button>
+</div>
+
